@@ -2,7 +2,7 @@
 title: "파일 기반 에이전트 메모리에서 먼저 정할 것"
 description: "Slack 기반 멀티 에이전트 시스템에서 파일 메모리를 반복 실패 방지에 쓰려면 읽기·쓰기 범위와 감사·롤백 책임부터 정해야 한다."
 pubDatetime: 2026-11-04T09:03:00+09:00
-category: backend
+category: review
 ---
 
 실패한 작업을 다음 날 다시 실행했는데 에이전트가 어제와 똑같은 실수를 반복해요. 이 글에서는 Anthropic의 memory tool 문서, tool combinations 문서, Managed Agents 아키텍처 글, Managed Agents memory 해설을 바탕으로 Slack 기반 멀티 에이전트 시스템에 파일 메모리를 도입할 때 어디에 경계를 그어야 하는지 따져 봐요.

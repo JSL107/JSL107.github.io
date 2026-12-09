@@ -2,7 +2,7 @@
 title: "OpenTelemetry GenAI 규약으로 에이전트 장애 경계 추적하기"
 description: "Slack 멀티 에이전트 시스템에서 모델 호출, 워크플로우, 에이전트 실행을 구분해 장애를 추적하는 방법을 검토합니다."
 pubDatetime: 2026-10-21T09:00:00+09:00
-category: infra
+category: review
 ---
 
 Slack에서 에이전트에게 일을 맡겼는데 응답이 늦거나 실패하면 겉으로는 “답이 안 왔다”는 것만 보입니다. 이 글은 OpenTelemetry GenAI Semantic Conventions의 공식 저장소와 GenAI span/event 문서, JavaScript 계측 문서를 바탕으로 TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템의 실패 지점을 어떻게 구분할지 검토한 개념 글이에요. 직접 붙여 운영한 후기는 아닙니다.

@@ -2,7 +2,7 @@
 title: "Deep Agents는 프레임워크보다 실행 하네스다"
 description: "Deep Agents의 planning, filesystem, subagents, human-in-the-loop를 장기 에이전트 작업의 실행 구조라는 관점에서 살펴본다."
 pubDatetime: 2026-08-27T19:06:00+09:00
-category: backend
+category: review
 ---
 
 ## 한 번의 호출로 끝나지 않는 일이 늘어날 때

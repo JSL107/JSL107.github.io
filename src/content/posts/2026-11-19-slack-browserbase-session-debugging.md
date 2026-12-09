@@ -2,7 +2,7 @@
 title: "Slack 웹 작업의 실패를 Browserbase 세션으로 추적하기"
 description: "Slack 에이전트의 웹 작업에 Browserbase를 붙일 때 달라지는 실행 기록과 인증 관리, 먼저 검증할 항목을 살펴본다."
 pubDatetime: 2026-11-19T19:46:00+09:00
-category: web
+category: review
 ---
 
 Slack에서 웹 페이지 확인을 에이전트에게 맡길 때 어려운 건 Puppeteer 스크립트를 짜는 일보다 실패한 작업을 다시 살펴보는 일이에요. 이 글은 Browserbase 공식 문서와 Node SDK 저장소, changelog를 읽고 정리한 조사 글이에요. 직접 운영한 결과는 아니고, 현재 Puppeteer 기반 Slack 에이전트 시스템에 도입한다면 어떨지 살펴봅니다.

@@ -2,7 +2,7 @@
 title: "Evalite로 PR에서 LLM 회귀 잡기"
 description: "Evalite로 자연어 라우팅과 PR 리뷰의 회귀를 평가하려면 작은 고정 데이터셋과 안정적인 기준선부터 만들어야 한다."
 pubDatetime: 2026-10-27T19:44:00+09:00
-category: note
+category: review
 ---
 
 Slack으로 LLM 에이전트를 운영하다 보면 명령과 로그는 정상인데 답변이 조금씩 엉뚱한 방향으로 가는 문제를 뒤늦게 발견해요. 이 글은 Evalite 공식 문서, v1 beta 문서, AI SDK 예제, 공식 GitHub 저장소를 읽고 정리한 조사예요. 직접 설치해서 이대리에 붙여 돌린 경험담은 아니에요.

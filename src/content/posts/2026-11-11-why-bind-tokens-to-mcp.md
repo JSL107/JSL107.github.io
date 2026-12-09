@@ -2,7 +2,7 @@
 title: "MCP 서버에 토큰을 묶어야 하는 이유"
 description: "Remote MCP Authorization의 토큰 경계와 도구별 권한 정책을 이대리의 외부 도구 호출 흐름에 대입해 살펴본다."
 pubDatetime: 2026-11-11T19:47:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 “이 PR 리뷰해줘”라고 하면 에이전트가 GitHub의 diff를 가져와 리뷰 초안을 만들어요. 사내 문서와 일정, 배포, 고객 데이터까지 연결한다면 각 도구 서버를 어떤 토큰으로 호출해야 할까요? 이 글은 Remote MCP Authorization 문서와 TypeScript SDK README, Descope·Permit.io의 해설을 바탕으로 HTTP 기반 MCP 서버의 권한 경계를 정리한 글이에요. 실제 서버를 연결해 검증한 운영기는 아니에요.

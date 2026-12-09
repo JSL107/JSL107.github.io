@@ -2,7 +2,7 @@
 title: "외부 작업을 재시도하기 전에 상태부터 확인해야 하는 이유"
 description: "timeout 뒤에도 외부 write는 성공했을 수 있으므로 postcondition 검증, idempotency key, receipt를 결합해 중복 부작용을 막아야 한다."
 pubDatetime: 2026-09-04T09:00:00+09:00
-category: backend
+category: review
 ---
 
 timeout은 응답을 받지 못했다는 뜻일 뿐, 외부 작업이 실패했다는 증거는 아니에요. Slack 기반 에이전트 실행기를 살펴보면서 실패 여부가 애매할 때 곧바로 재시도하지 말고 실제 상태부터 확인해야 하는 이유를 정리해 볼게요. 외부 write가 섞인 큐·webhook 재처리 경로를 다루는 백엔드 개발자를 독자로 생각하고 썼고, 범위는 논문과 벤더 문서로 개념을 정리한 뒤 제 시스템에 어떻게 적용할지 계획을 세우는 데까지예요. 실제로 적용해서 측정한 수치는 이 글에 없어요.

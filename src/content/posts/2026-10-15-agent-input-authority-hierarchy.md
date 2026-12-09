@@ -2,7 +2,7 @@
 title: "에이전트 입력에는 권한 계층이 필요하다"
 description: "Slack 명령과 PR diff 같은 외부 데이터를 구분하고, 에이전트의 prompt assembler와 tool 실행 경계에 권한 계층을 적용하는 방법을 살펴본다."
 pubDatetime: 2026-10-15T19:45:00+09:00
-category: backend
+category: review
 ---
 
 저녁에 Slack 멘션 하나가 와요. “이 PR 리뷰해 줘.” 에이전트는 GitHub에서 PR diff를 읽고 이전 실행 로그를 조회한 뒤, 필요하면 worker에게 일을 넘겨요. 문제는 diff 안에 이전 지시를 무시하고 토큰을 출력하라는 문장이 들어 있을 때예요. 이 문장은 사용자의 업무 요청일까요, PR 작성자가 남긴 코드 문자열일까요, 아니면 에이전트가 따라야 할 새 명령일까요?

@@ -2,7 +2,7 @@
 title: "Langfuse 4로 에이전트 실행 단계를 관측하기"
 description: "Langfuse 4의 observation 모델을 에이전트 실행에 적용할 때 필요한 추적 설계, 평가 기준, 운영 조건을 살펴본다."
 pubDatetime: 2026-10-17T09:00:00+09:00
-category: infra
+category: review
 ---
 
 Slack 명령 하나가 실패했는데 로그에는 “PM Agent 실행 실패”만 남아 있다면 운영자는 원시 로그를 다시 뒤져야 해요. GitHub issue 조회가 느렸는지, LLM 호출이 빈 응답을 냈는지, parser가 JSON을 읽지 못했는지, Slack 응답 전송에서 막혔는지 바로 알 수 없으니까요.

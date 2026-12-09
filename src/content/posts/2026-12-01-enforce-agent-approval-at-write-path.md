@@ -2,7 +2,7 @@
 title: "에이전트 승인은 서버의 쓰기 경로에서 강제한다"
 description: "Pushary를 Slack 멀티 에이전트에 붙일 때 MCP 연결과 서버 쓰기 경로의 승인 게이트가 어떻게 다른지 살펴본다."
 pubDatetime: 2026-12-01T19:46:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 돌아가는 에이전트라면 PR을 읽고 업무 로그 초안을 만드는 일부터 시작하기 쉬워요. 이 글은 Pushary 문서와 예제를 바탕으로, TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템에서 위험한 쓰기 작업을 어떻게 승인받을지 살펴본 조사 글이에요. 제품 서버에 직접 붙여 운영한 후기는 아니에요.

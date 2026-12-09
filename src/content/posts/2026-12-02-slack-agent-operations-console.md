@@ -2,7 +2,7 @@
 title: "Slack 에이전트에 운영 콘솔이 필요해지는 순간"
 description: "Slack 에이전트의 실행 검토 화면에 ChatKit을 적용할 수 있는 범위와 서버에서 직접 책임져야 할 경계를 살펴본다."
 pubDatetime: 2026-12-02T19:46:00+09:00
-category: backend
+category: review
 ---
 
 ## Slack 답장만으로는 운영이 끝나지 않는다

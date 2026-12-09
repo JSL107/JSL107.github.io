@@ -2,7 +2,7 @@
 title: "LLM 응답을 실행 타임라인으로 기록하기"
 description: "Gemini Interactions API의 step 모델을 살펴보고 Slack 기반 멀티 에이전트 시스템의 실행 로그에 적용할 범위와 한계를 정리한다."
 pubDatetime: 2026-11-24T19:46:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 “이 PR 좀 봐줘”라고 요청했는데 40초 뒤 긴 리뷰 문장 하나만 도착했다고 해봐요. 사용자는 답을 받았지만 운영자는 모델이 어떤 도구를 썼는지, 어디서 실패했는지, 어느 단계부터 재시도해야 하는지 알기 어려워요.

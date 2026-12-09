@@ -13,8 +13,8 @@ Puppeteer 크롤러의 최종 작업 로그에 같은 오류 문구만 반복돼
 
 ```ts
 } catch (e) {
-console.error(this.formatLogMessage((e as any)?.message || String(e)));
-throw new Error('Failed to collect row handles');
+  console.error(this.formatLogMessage((e as any)?.message || String(e)));
+  throw new Error('Failed to collect row handles');
 }
 ```
 
@@ -44,11 +44,11 @@ Failed to collect row handles
 
 ```ts
 try {
-// 목록 행 핸들 수집
+  // 목록 행 핸들 수집
 } catch (error) {
-const cause =
-error instanceof Error ? error.message : String(error);
-throw new Error(`Failed to collect row handles: ${cause}`);
+  const cause =
+    error instanceof Error ? error.message : String(error);
+  throw new Error(`Failed to collect row handles: ${cause}`);
 }
 ```
 
@@ -108,12 +108,12 @@ URL 기반 게시물 식별자 추출 실패
 
 ```ts
 type CrawlerFailure = {
-stage: 'ROW_COLLECTION' | 'DETAIL_ENTRY' | 'IDENTIFIER_CHECK';
-code: string;
-message: string;
-cause?: string;
-dialogs?: string[];
-judgment?: string;
+  stage: 'ROW_COLLECTION' | 'DETAIL_ENTRY' | 'IDENTIFIER_CHECK';
+  code: string;
+  message: string;
+  cause?: string;
+  dialogs?: string[];
+  judgment?: string;
 };
 ```
 

@@ -49,14 +49,14 @@ Sorry, the diff exceeded the maximum number of lines (20000)
 
 ```ts
 {
-workerRole: WorkerRole.REVIEWER,
-triggerKind: TriggerKind.REVIEW_SWEEP,
-requestSnapshot: {
-changeRef,
-repository,
-reviewNumber,
-dryRun,
-},
+  workerRole: WorkerRole.REVIEWER,
+  triggerKind: TriggerKind.REVIEW_SWEEP,
+  requestSnapshot: {
+    changeRef,
+    repository,
+    reviewNumber,
+    dryRun,
+  },
 }
 ```
 
@@ -117,14 +117,14 @@ return [];
 
 ```ts
 catch (error) {
-const reason = error instanceof Error
-? error.message
-: String(error);
-logger.error(
-`제안 판정 게이트 실패 — 변화 ${detectedChanges.length}건을 ` +
-`제안 0건으로 처리: ${reason}`,
-);
-return [];
+  const reason = error instanceof Error
+    ? error.message
+    : String(error);
+  logger.error(
+    `제안 판정 게이트 실패 — 변화 ${detectedChanges.length}건을 ` +
+      `제안 0건으로 처리: ${reason}`,
+  );
+  return [];
 }
 ```
 

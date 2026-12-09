@@ -2,7 +2,7 @@
 title: "SDK 도입 전에 나눌 위임과 대화 소유권"
 description: "Slack 멀티 에이전트 시스템에서 worker 호출과 대화 소유권 이전을 구분하고, 권한과 승인 경계를 점검한다."
 pubDatetime: 2026-10-30T19:48:00+09:00
-category: backend
+category: review
 ---
 
 LLM 기반 Slack 봇에서 worker가 늘어나면 라우터의 질문도 “어디로 보낼까?”에서 “보낸 뒤에는 누가 사용자에게 답할까?”로 바뀌어요. 이 글은 현재 운영 중인 Slack 멀티 에이전트 시스템을 점검하려고 OpenAI Agents SDK for TypeScript의 공식 문서와 예제를 읽은 기록이에요. 직접 프로젝트에 붙여 실행한 후기는 아니에요.

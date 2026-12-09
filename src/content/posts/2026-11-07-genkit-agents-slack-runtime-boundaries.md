@@ -2,7 +2,7 @@
 title: "Genkit Agents를 기존 Slack 런타임에 어디까지 맡길까"
 description: "Genkit flow와 Agents API가 맡을 수 있는 상태를 기존 NestJS 기반 Slack 봇의 책임과 비교한다."
 pubDatetime: 2026-11-07T19:45:00+09:00
-category: backend
+category: review
 ---
 
 Slack 봇에 LLM 기능을 늘리다 보면 모델을 호출하는 코드보다 실행 상태를 관리하는 코드가 더 커져요. 공식 Genkit 문서, Firebase 블로그, Genkit 공식 README를 읽고 TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템에 대입해 보면서 프레임워크와 기존 앱의 경계를 살펴봤어요.

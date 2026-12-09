@@ -2,7 +2,7 @@
 title: "Claude Agent SDK를 NestJS에 넣기 전에 볼 경계"
 description: "Claude Agent SDK가 CLI 래핑에서 줄여 주는 코드와 NestJS 애플리케이션에 남는 권한·세션·배포 책임을 살펴본다."
 pubDatetime: 2026-11-09T19:47:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 PR 리뷰를 요청하면 백엔드 에이전트가 명령을 받았다고 응답해요. 이어 GitHub에서 diff를 읽고 리뷰 진행 상황을 갱신한 뒤 결과를 Slack thread에 남겨요. 이 글에서는 Claude Agent SDK for TypeScript 공식 문서와 공식 GitHub 저장소를 바탕으로, 이 흐름에 SDK를 넣으면 어떤 코드가 줄고 어떤 책임이 남는지 살펴봐요. NestJS 프로젝트에 실제로 붙여 부하나 장애 사례까지 검증한 글은 아니에요.

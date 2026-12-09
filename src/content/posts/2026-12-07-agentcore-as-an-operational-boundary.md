@@ -2,7 +2,7 @@
 title: "AgentCore는 대체재보다 경계선이다"
 description: "Slack 멀티 에이전트 시스템에 AgentCore를 대입해 Runtime, Gateway, Observability로 넘길 책임과 직접 유지할 책임을 구분한다."
 pubDatetime: 2026-12-07T19:47:00+09:00
-category: infra
+category: review
 ---
 
 Slack 요청 하나를 오래 실행하는 에이전트가 처리하려면 모델 호출만으로는 부족해요. 라우팅과 세션 격리, 도구 권한, 재시도, 실행 기록까지 운영해야 해요. 이 글은 AgentCore를 AWS 계정에 배포해 측정한 결과가 아니라, 공식 문서와 TypeScript SDK README, 공식 샘플 저장소를 TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템에 대입해 살펴본 조사예요.

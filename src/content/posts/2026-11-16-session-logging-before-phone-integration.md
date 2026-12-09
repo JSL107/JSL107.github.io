@@ -2,7 +2,7 @@
 title: "전화 실행면보다 세션 기록이 먼저다"
 description: "Slack 기반 자동화에 전화 입력을 붙이기 전에 Realtime 세션과 도구 호출을 기존 실행 기록에 담는 방법을 검토한다."
 pubDatetime: 2026-11-16T19:46:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 요청 하나를 처리하던 자동화에 전화를 붙이려면 실행의 경계부터 다시 정해야 해요. OpenAI Realtime API 공식 블로그, Realtime/audio 문서, SIP 문서, 공식 예제 저장소를 바탕으로 구조를 살펴보고 운영 중인 Slack 기반 멀티 에이전트 시스템에 대입해 봤어요. 실제 전화번호와 SIP trunk를 연결해 지연 시간이나 비용을 측정한 결과는 아니에요.

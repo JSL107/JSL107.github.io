@@ -2,7 +2,7 @@
 title: "NestJS 에이전트의 모델 운영 경계를 LiteLLM으로 분리할 수 있을까"
 description: "credential, budget, rate limit, fallback, 비용 추적을 LiteLLM으로 넘기는 경계를 그려보고, CLI 구독으로 모델을 부르는 지금 구조에는 왜 그대로 붙지 않는지까지 짚는다."
 pubDatetime: 2026-08-31T19:13:00+09:00
-category: backend
+category: review
 ---
 
 ## 모델 라우팅을 코드에 두면 운영이 배포 속도에 묶인다

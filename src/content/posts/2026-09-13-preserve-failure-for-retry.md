@@ -22,8 +22,8 @@ category: backend
 ```ts
 attempts: 2,
 backoff: {
-type: 'exponential',
-delay: 60_000,
+  type: 'exponential',
+  delay: 60_000,
 }
 ```
 
@@ -69,11 +69,11 @@ task 실패
 
 ```ts
 if (
-failedTaskCount > 0 &&
-!hasDeliverableSummary &&
-previews.length === 0
+  failedTaskCount > 0 &&
+  !hasDeliverableSummary &&
+  previews.length === 0
 ) {
-// 실패 안내 후 throw
+  // 실패 안내 후 throw
 }
 ```
 
@@ -115,11 +115,11 @@ task 실행
 
 ```ts
 const lowFrequencyRetryOptions = {
-attempts: 4,
-backoff: {
-type: 'exponential',
-delay: 1_800_000,
-},
+  attempts: 4,
+  backoff: {
+    type: 'exponential',
+    delay: 1_800_000,
+  },
 };
 ```
 

@@ -2,7 +2,7 @@
 title: "Claude Code Hooks로 에이전트 실행 정책을 어디까지 강제할 수 있나"
 description: "Claude Code Hooks가 지침만으로 강제하기 어려운 실행 정책을 어디에서 다룰 수 있는지 살펴본다."
 pubDatetime: 2026-11-21T19:45:00+09:00
-category: note
+category: review
 ---
 
 코딩 에이전트에게 “작업이 끝나면 테스트까지 돌려라”라고 적어 둬도, 어느 날은 파일 몇 개만 고치고 “완료했다”고 말해요. 이 글에서는 Claude Code Hooks의 이벤트·설정·출력 계약을 바탕으로, 멀티 에이전트 백엔드 시스템의 실행 정책에 어떻게 대입할 수 있을지 살펴봐요. 실제 레포에 hook을 붙여 운영해 본 결과는 아니에요.

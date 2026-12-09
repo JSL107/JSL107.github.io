@@ -2,7 +2,7 @@
 title: "nginx reverse proxy는 그대로, Kubernetes는 Gateway API로"
 description: "단독 nginx의 reverse proxy는 여전히 유효하지만, Kubernetes에서는 ingress-nginx 은퇴에 맞춰 Gateway API로 단계적으로 전환해야 한다."
 pubDatetime: 2026-09-07T09:00:00+09:00
-category: infra
+category: review
 ---
 
 2025년 11월 11일, 쿠버네티스 블로그에 [ingress-nginx 컨트롤러 은퇴 공지](https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/)가 올라왔어요. 공지가 그 시점에 발표한 계획은 "best-effort 유지보수를 2026년 3월까지 이어가고, 그 뒤에는 더 이상 릴리스도, 버그 수정도, 새로 발견되는 보안 취약점을 막는 업데이트도 없다"였어요. 즉 멈추는 것은 릴리스와 버그 수정, 보안 취약점 업데이트 세 가지고, 이 글을 쓰는 지금은 공지가 말한 2026년 3월이 이미 지난 시점이에요.
