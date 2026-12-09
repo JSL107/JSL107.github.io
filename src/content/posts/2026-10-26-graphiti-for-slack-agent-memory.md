@@ -2,7 +2,7 @@
 title: "Slack 에이전트의 기억 계층으로 Graphiti 검토하기"
 description: "Graphiti의 시간 기반 사실 모델을 Slack 에이전트 기억에 적용할 수 있는지 살펴보고, 작은 실험에서 확인할 설계와 운영 조건을 정리한다."
 pubDatetime: 2026-10-26T19:45:00+09:00
-category: backend
+category: review
 ---
 
 Slack 에이전트가 오래된 사실과 새 사실을 함께 다뤄야 한다면 Graphiti가 기억 계층의 후보가 될 수 있을까요? 이 글은 운영 후기가 아니에요. 공식 README와 문서, Quick Start 예제, Zep의 소개 글과 temporal knowledge graph 논문을 읽고 도입 전에 확인할 설계를 정리한 조사 글이에요.

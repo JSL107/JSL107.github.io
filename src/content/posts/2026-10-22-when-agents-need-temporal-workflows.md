@@ -2,7 +2,7 @@
 title: "에이전트의 장기 실행에 Temporal이 필요한 순간"
 description: "Temporal의 실행 이력이 장기 실행 에이전트에서 LLM 판단과 외부 부수 효과를 어떻게 보존하는지 살펴본다."
 pubDatetime: 2026-10-22T19:45:00+09:00
-category: infra
+category: review
 ---
 
 워커가 재시작돼도 이미 끝난 LLM 판단과 외부 부수 효과를 어떻게 보존할 수 있을까요? Temporal의 Durable Execution을 TypeScript 기반 Slack 멀티 에이전트 시스템에 대입해 봤어요. Temporal의 TypeScript 문서, AI SDK by Vercel 통합 문서, 공식 블로그와 샘플 코드를 읽고 정리한 개념 검토예요. 직접 운영에 적용한 후기는 아니에요.

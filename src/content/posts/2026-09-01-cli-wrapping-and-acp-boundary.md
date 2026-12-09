@@ -2,7 +2,7 @@
 title: "stdout만으로는 실행 상태도 권한도 취소도 구분되지 않는다"
 description: "Coding Agent CLI를 stdout으로 감싸면 실행 상태와 도구 호출, 권한 요청, 취소가 한 덩어리로 섞인다. ACP가 그 경계를 어떤 사건으로 갈라놓는지 읽고, Slack 멀티 에이전트 시스템에 붙이기 전에 무엇부터 캡처할지 정리한다."
 pubDatetime: 2026-09-01T19:07:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 Coding Agent CLI를 감싸는 구조는 쉽게 만들 수 있어요. 하지만 운영에 들어가면 실행 상태와 도구 호출, 권한 요청, 취소를 stdout만으로 구분하기 어렵죠. Agent Client Protocol, 줄여서 ACP는 이를 Client와 Agent 사이의 구조화된 사건으로 다뤄요. 그렇다고 곧바로 표준 경계로 삼을 수 있는 건 아니어서 적용 범위와 protocol version을 먼저 따져야 해요. 다만 아래 글은 공식 문서와 스키마를 읽고 제 시스템에 비춰 본 정리이지 ACP Client를 붙여 돌려본 기록은 아니에요.

@@ -10,6 +10,8 @@ export const CATEGORIES = {
   web: "웹·네트워크",
   infra: "인프라·운영",
   note: "기록",
+  // 문서·스펙을 읽고 내 시스템에 대입해 본 글. 직접 겪고 잰 사례 글과 구분되게 따로 둔다.
+  review: "조사·검토",
 } as const;
 
 export type CategoryId = keyof typeof CATEGORIES;

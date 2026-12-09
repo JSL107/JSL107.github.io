@@ -2,7 +2,7 @@
 title: "프롬프트보다 경계를 먼저 세우기"
 description: "CaMeL의 실행 경계와 값의 출처 검사를 Slack·GitHub·CLI 에이전트에 적용하는 방법을 검토한다."
 pubDatetime: 2026-11-06T19:47:00+09:00
-category: backend
+category: review
 ---
 
 Slack으로 들어온 자연어 요청에 따라 GitHub 이슈와 PR diff를 읽고 필요하면 CLI까지 호출하는 에이전트라면 외부 입력이 다음 행동을 바꾸지 못하도록 경계를 어디에 둬야 할까요? 이 글에서는 CaMeL 논문과 공개 저장소, 프롬프트 인젝션 방어 패턴 논문과 해설 글을 바탕으로 TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템에 적용할 설계 원칙을 살펴봐요. CaMeL을 직접 붙여 운영한 기록은 아니에요.

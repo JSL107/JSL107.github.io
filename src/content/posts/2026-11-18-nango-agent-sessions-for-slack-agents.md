@@ -2,7 +2,7 @@
 title: "Nango Agent Sessions로 Slack 에이전트 권한을 실행 단위로 제한하기"
 description: "Nango Agent Sessions의 권한 경계를 Slack 멀티 에이전트에 적용할 위치와 도입 전 확인할 한계를 살펴본다."
 pubDatetime: 2026-11-18T19:47:00+09:00
-category: backend
+category: review
 ---
 
 Slack 에이전트가 여러 업무 도구에 접근하기 시작하면 모델을 고르는 일만큼 사용자별 credential과 에이전트별 권한 범위도 중요해져요. 이 글은 Nango의 공식 문서, changelog, 공개 GitHub README를 바탕으로 Slack 기반 TypeScript/NestJS 멀티 에이전트의 어디에 Agent Sessions를 적용할 수 있고 어떤 한계가 있는지 살펴본 조사예요. 직접 연결해 성능·장애율·운영 비용을 측정한 결과는 아니에요.

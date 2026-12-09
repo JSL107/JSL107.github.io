@@ -2,7 +2,7 @@
 title: "도구가 많을수록 Code Mode가 맞는 이유"
 description: "Cloudflare Agents SDK의 Code Mode가 복잡한 도구 실행 계획과 중간 데이터를 어떻게 다루며, 어떤 작업에 적용할 만한지 살펴본다."
 pubDatetime: 2026-08-22T19:05:00+09:00
-category: backend
+category: review
 ---
 Slack에서 “이 PR 리뷰해줘”라고 말하는 건 겉보기에 단순하지만 구현부에서는 여러 도구를 호출하고 큰 중간 결과까지 처리해야 해요. Cloudflare Agents SDK의 Code Mode는 도구를 하나 더 보태는 기능이 아니에요. 커진 도구 목록을 코드로 조합하고 필요한 결과만 모델에 돌려주는 실행 방식이죠. 아래는 공식 문서와 저장소 README를 읽고 정리한 내용이고 제 Slack 에이전트에 붙여 돌려본 건 아직 아니에요.
 

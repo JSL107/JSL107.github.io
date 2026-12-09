@@ -2,7 +2,7 @@
 title: "AGENTS.md를 레포 정책으로 두는 이유"
 description: "AGENTS.md의 지시 체인을 살펴보고, Slack 멀티 에이전트 시스템에서 규칙을 어디에 둘지 판단한다."
 pubDatetime: 2026-12-03T19:46:00+09:00
-category: note
+category: review
 ---
 
 `AGENTS.md`는 코딩 에이전트에게 매번 설명하던 작업 규칙을 레포에 적어 두는 방법이에요. OpenAI Codex와 GitHub Copilot 문서를 바탕으로 TypeScript·NestJS 기반 Slack 멀티 에이전트 시스템에서 어떤 규칙을 어디에 둘지 살펴봤어요. 실제 레포에 새 하위 `AGENTS.md`를 추가해 운영한 결과는 아니에요.

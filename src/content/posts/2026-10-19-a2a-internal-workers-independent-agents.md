@@ -2,7 +2,7 @@
 title: "A2A로 구분하는 내부 워커와 독립 에이전트"
 description: "Slack 멀티 에이전트 시스템에서 A2A를 모든 워커에 적용하기보다 독립 에이전트 위임의 설계 기준으로 사용하는 방법을 살핀다."
 pubDatetime: 2026-10-19T09:00:00+09:00
-category: backend
+category: review
 ---
 
 Slack 멀티 에이전트 시스템에서 내부 워커를 부르는 일과 독립 에이전트에게 일을 맡기는 일은 경계가 달라요. 이 글은 A2A Protocol v1.0 문서, 공식 저장소, 공식 JavaScript SDK README, Google Codelab 예제를 읽고 그 차이를 정리한 글이에요. 직접 붙여 운영해 본 후기는 아니에요.

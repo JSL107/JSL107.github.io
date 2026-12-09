@@ -2,7 +2,7 @@
 title: "Slack 에이전트의 운영 지표에 Semantic Layer를 두는 이유"
 description: "Slack 에이전트가 운영 DB의 숫자를 답할 때 Semantic Layer로 질문 범위를 제한하고 지표 정의를 고정하는 방법을 살펴봅니다."
 pubDatetime: 2026-11-17T19:45:00+09:00
-category: backend
+category: review
 ---
 
 Slack에서 “지난주 에이전트 실패율이 왜 올랐어?”라고 물었을 때, 봇이 빠르게 그럴듯한 오답을 내놓는 건 답이 늦는 것보다 위험해요. 같은 DB를 봐도 실패율의 분모를 전체 실행으로 잡을지 재시도 후 최종 실행으로 잡을지, fallback을 성공으로 셀지 실패로 셀지에 따라 숫자가 달라지니까요.

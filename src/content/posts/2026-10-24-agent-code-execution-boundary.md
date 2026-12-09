@@ -2,7 +2,7 @@
 title: "에이전트의 코드 실행 경계 설계하기"
 description: "Slack 기반 멀티 에이전트 시스템에서 코드 실행을 격리할 범위와 실행 기록·실패 처리를 검토한다."
 pubDatetime: 2026-10-24T19:43:00+09:00
-category: infra
+category: review
 ---
 
 Slack에서 에이전트에게 PR 리뷰를 맡길 때 diff를 읽는 데서 그치지 않고 의존성을 설치해 테스트까지 돌리려면 실행 공간을 어디에 둘지 정해야 해요. 이 글은 Cloudflare Sandbox, Cloudflare Agents의 Sandbox 도구 문서, E2B의 sandbox와 coding agents 문서, Modal Sandboxes 문서를 바탕으로 지금 만들고 있는 Slack 기반 LLM 멀티 에이전트 시스템의 실행 경계를 검토한 글이에요. 직접 운영해 본 후기는 아니에요.

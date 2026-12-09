@@ -2,7 +2,7 @@
 title: "에이전트의 행동을 통제하는 실행 전 권한 경계"
 description: "Arcade.dev Actions Runtime을 통해 사용자별 OAuth 권한, 도구 실행, 감사 로그를 에이전트의 행동 경계로 분리하는 방법을 살펴본다."
 pubDatetime: 2026-09-02T19:09:00+09:00
-category: backend
+category: review
 ---
 
 PR을 열면 리뷰 코멘트 두 개가 나란히 붙어 있는데 아이콘도 계정도 제 것으로 똑같아요. 하나는 제가 달았고 하나는 봇이 제 PAT(personal access token, 개인 계정으로 발급한 액세스 토큰)로 달았어요.
