@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-labelledby="t d" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <title id="t">세 실패에서 보인 상태와 실제 결과</title>
+  <desc id="d">스토리지 스킴 변경은 발송 대기로 보였지만 No such object로 미발송. HEIC 첨부는 수정 배포 뒤 정상으로 보였지만 HEIC만 계속 실패. 크레딧 부족은 메시지 상태가 발송 완료였지만 한 통도 나가지 않음.</desc>
+  <rect width="680" height="300" rx="12" fill="#f8fafc"/>
+  <g font-size="13" font-weight="700" fill="#475569">
+    <text x="24" y="40">실패</text>
+    <text x="232" y="40">시스템에 보인 상태</text>
+    <text x="468" y="40">실제 결과</text>
+  </g>
+  <g font-size="13" fill="#0f172a">
+    <text x="24" y="92">① 스토리지 스킴 변경</text>
+    <rect x="224" y="70" width="180" height="34" rx="6" fill="#dcfce7"/>
+    <text x="236" y="92">발송 대기</text>
+    <text x="414" y="92" fill="#64748b">→</text>
+    <rect x="460" y="70" width="196" height="34" rx="6" fill="#fee2e2"/>
+    <text x="472" y="92">No such object, 미발송</text>
+
+    <text x="24" y="162">② HEIC 첨부</text>
+    <rect x="224" y="140" width="180" height="34" rx="6" fill="#dcfce7"/>
+    <text x="236" y="162">수정 배포 뒤 정상 발송</text>
+    <text x="414" y="162" fill="#64748b">→</text>
+    <rect x="460" y="140" width="196" height="34" rx="6" fill="#fee2e2"/>
+    <text x="472" y="162">HEIC 첨부만 계속 실패</text>
+
+    <text x="24" y="232">③ 발송 크레딧 부족</text>
+    <rect x="224" y="210" width="180" height="34" rx="6" fill="#dcfce7"/>
+    <text x="236" y="232">메시지 상태 '발송 완료'</text>
+    <text x="414" y="232" fill="#64748b">→</text>
+    <rect x="460" y="210" width="196" height="34" rx="6" fill="#fee2e2"/>
+    <text x="472" y="232">한 통도 나가지 않음</text>
+  </g>
+  <text x="24" y="280" font-size="12" fill="#475569">세 실패는 생김새가 달랐지만 전부 보이는 상태와 실제가 어긋나 있었다.</text>
+</svg>

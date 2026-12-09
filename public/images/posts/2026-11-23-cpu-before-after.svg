@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-labelledby="t d" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <title id="t">3D 오피스 합계 CPU 사용량, 바꾸기 전과 후</title>
+  <desc id="d">같은 조건에서 60초 동안 1초 간격으로 잰 합계 CPU. 변경 전 151.8%, 변경 후 30.1%, 비교 대상인 2D 화면 20.5%.</desc>
+  <rect width="640" height="260" rx="12" fill="#f8fafc"/>
+  <text x="24" y="36" font-size="16" font-weight="700" fill="#0f172a">합계 CPU 사용량 (WebContent + GPU + 앱)</text>
+  <text x="24" y="58" font-size="12" fill="#475569">960×1050 창, 1초 간격 60개 표본. 여러 프로세스 합이라 100%를 넘을 수 있다.</text>
+  <g font-size="13" fill="#0f172a">
+    <text x="24" y="104">변경 전 3D</text>
+    <rect x="120" y="88" width="420" height="24" rx="4" fill="#dc2626"/>
+    <text x="548" y="105" font-weight="700">151.8%</text>
+    <text x="24" y="154">변경 후 3D</text>
+    <rect x="120" y="138" width="83" height="24" rx="4" fill="#2563eb"/>
+    <text x="211" y="155" font-weight="700">30.1%</text>
+    <text x="24" y="204">2D 화면</text>
+    <rect x="120" y="188" width="57" height="24" rx="4" fill="#94a3b8"/>
+    <text x="185" y="205" font-weight="700">20.5%</text>
+  </g>
+  <text x="24" y="242" font-size="12" fill="#475569">약 80.2% 감소 · 변경 기반 렌더링과 정적 객체 묶음을 함께 적용한 결과라 각각의 기여도는 이 그림에서 나뉘지 않는다.</text>
+</svg>
