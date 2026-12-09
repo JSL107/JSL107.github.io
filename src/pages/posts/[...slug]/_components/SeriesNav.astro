@@ -1,0 +1,37 @@
+---
+import { getPostUrl } from "@/utils/getPostPaths";
+import config from "@/config";
+
+type SeriesPost = { id: string; title: string; filePath: string | undefined };
+
+type Props = {
+  series: { title: string; posts: SeriesPost[] }[];
+};
+
+const { series } = Astro.props;
+const locale = Astro.currentLocale ?? config.site.lang;
+---
+
+{
+  series.length > 0 && (
+    <section data-pagefind-ignore class="my-8" aria-label="함께 읽기">
+      {series.map(group => (
+        <div class="mb-6">
+          <h2 class="mb-2 text-lg font-semibold">함께 읽기 · {group.title}</h2>
+          <ul class="list-disc space-y-1 ps-5">
+            {group.posts.map(post => (
+              <li>
+                <a
+                  href={getPostUrl(post.id, post.filePath, locale)}
+                  class="text-accent/85 hover:opacity-75"
+                >
+                  {post.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  )
+}

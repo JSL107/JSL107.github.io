@@ -15,6 +15,8 @@ import ShareLinks from "./_components/ShareLinks.astro";
 import BackButton from "./_components/BackButton.astro";
 import BackToTopButton from "./_components/BackToTopButton.astro";
 import AdjacentPostNav from "./_components/AdjacentPostNav.astro";
+import SeriesNav from "./_components/SeriesNav.astro";
+import { SERIES } from "@/data/series";
 import config from "@/config";
 
 export async function getStaticPaths() {
@@ -22,12 +24,44 @@ export async function getStaticPaths() {
   // 옛 글도 페이지는 만든다 — 목록에서만 뺐을 뿐 연도별에서 열려야 한다.
   const sortedPosts = sortPosts(posts);
 
+  // 함께 읽기: 묶음 이름표의 글 이름을 실제 글로 바꾼다. 없는 이름은 오타라 빌드를 멈춘다.
+  const byFileName = new Map(
+    posts.map(post => [
+      post.filePath
+        ?.split("/")
+        .pop()
+        ?.replace(/\.mdx?$/, ""),
+      post,
+    ])
+  );
+  const missing = SERIES.flatMap(group => group.posts).filter(
+    name => !byFileName.has(name)
+  );
+  if (missing.length > 0) {
+    throw new Error(`src/data/series.ts: 없는 글 이름 ${missing.join(", ")}`);
+  }
+  const seriesFor = (post: (typeof posts)[number]) =>
+    SERIES.filter(group =>
+      group.posts.some(name => byFileName.get(name) === post)
+    ).map(group => ({
+      title: group.title,
+      posts: group.posts
+        .map(name => byFileName.get(name)!)
+        .filter(found => found !== post)
+        .map(found => ({
+          id: found.id,
+          title: found.data.title,
+          filePath: found.filePath,
+        })),
+    }));
+
   // 이전·다음은 같은 부류끼리 잇는다. 섞으면 올해 쓴 글의 "이전 글" 이 2022년 필기가 된다.
   const buildPaths = (group: typeof sortedPosts) =>
     group.map((post, index) => ({
       params: { slug: getPostSlug(post.id, post.filePath) },
       props: {
         post,
+        series: seriesFor(post),
         // group is newest-first, so "older" (prev) is a higher index
         // and "newer" (next) is a lower index.
         prevPost:
@@ -63,11 +97,15 @@ type AdjacentPost = {
 
 type Props = {
   post: CollectionEntry<"posts">;
+  series: {
+    title: string;
+    posts: { id: string; title: string; filePath: string | undefined }[];
+  }[];
   prevPost: AdjacentPost;
   nextPost: AdjacentPost;
 };
 
-const { post, prevPost, nextPost } = Astro.props;
+const { post, series, prevPost, nextPost } = Astro.props;
 const locale = Astro.currentLocale ?? config.site.lang;
 
 const {
@@ -179,6 +217,8 @@ const ogImage = ogImageUrl
     </article>
 
     <hr class="my-8 border-dashed" />
+
+    <SeriesNav {series} />
 
     <EditPost class="sm:hidden" {hideEditPost} {post} />
 
