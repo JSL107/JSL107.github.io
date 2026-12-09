@@ -41,8 +41,8 @@ if (!result) return;
 ```ts
 const result = await checkConnections(domain);
 if (!result) {
-// 점검 결과 저장소에 시간 초과 기록
-return;
+  // 점검 결과 저장소에 시간 초과 기록
+  return;
 }
 // 확인한 결과를 점검 결과 저장소에 기록
 ```

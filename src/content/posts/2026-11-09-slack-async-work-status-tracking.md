@@ -29,9 +29,9 @@ Slack에서 오래 걸리는 작업을 비동기로 맡기면 사용자는 “�
 
 ```ts
 findLatestUserRun({
-agentType,
-slackUserId,
-startedSince: workTurnAt - 30분,
+  agentType,
+  slackUserId,
+  startedSince: workTurnAt - 30분,
 });
 ```
 

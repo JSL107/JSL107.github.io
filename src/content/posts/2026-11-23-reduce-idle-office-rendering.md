@@ -38,14 +38,14 @@ category: web
 ```javascript
 let renderRequired = true;
 function invalidateScene() {
-renderRequired = true;
+  renderRequired = true;
 }
 function frame() {
-if (renderRequired) {
-webgl.render(scene, camera);
-renderRequired = false;
-}
-requestAnimationFrame(frame);
+  if (renderRequired) {
+    webgl.render(scene, camera);
+    renderRequired = false;
+  }
+  requestAnimationFrame(frame);
 }
 ```
 

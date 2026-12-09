@@ -47,9 +47,9 @@ refresh_token=...; Path=<토큰 갱신 경로>; HttpOnly; Secure; SameSite=None
 
 ```typescript
 this.authenticationCookieOptions = {
-httpOnly: true,
-secure: this.isProductionEnvironment,
-sameSite: this.isProductionEnvironment ? 'none' : 'lax',
+  httpOnly: true,
+  secure: this.isProductionEnvironment,
+  sameSite: this.isProductionEnvironment ? 'none' : 'lax',
 };
 ```
 

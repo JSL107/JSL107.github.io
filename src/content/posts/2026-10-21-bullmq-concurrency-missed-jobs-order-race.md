@@ -50,8 +50,8 @@ category: backend
 
 ```ts
 const workerOptions = {
-lockDuration: /* 기존 설정 */,
-concurrency: 2,
+  lockDuration: /* 기존 설정 */,
+  concurrency: 2,
 };
 ```
 
@@ -99,8 +99,8 @@ paper-intraday-stop   2-57/5    → 2, 7, 12, 17, 22, ...분
 
 ```ts
 if (isPaperOrderFill(job) || isPaperIntradayStop(job)) {
-await runExclusively(() => process(job));
-return;
+  await runExclusively(() => process(job));
+  return;
 }
 await process(job);
 ```
