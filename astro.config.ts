@@ -21,6 +21,11 @@ import config from "./astro-paper.config";
 
 export default defineConfig({
   site: config.site.url,
+  // 같은 작업을 다룬 글을 하나로 합쳤다. 옛 주소로 들어와도 합친 글로 간다.
+  redirects: {
+    "/posts/2026-12-15-windows-restore-script-chain-failures":
+      "/posts/2026-12-16-removing-macos-assumptions-from-windows-restore/",
+  },
   integrations: [
     mdx(),
     sitemap({
