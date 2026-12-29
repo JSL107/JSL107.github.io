@@ -3,6 +3,7 @@ title: "Windows 복원 스크립트가 한 번에 끝나지 않은 이유"
 description: "Windows 복원 과정에서 이어진 hooks 치환 크래시, Codex 미탐지, 스킬 백업 중복 로드와 이를 검증할 기준을 살펴봅니다."
 pubDatetime: 2026-12-15T19:45:00+09:00
 category: note
+draft: true
 ---
 
 Windows에서 복원 스크립트를 한 번 실행하면 hooks와 Codex 설정, 스킬 백업이 제자리로 돌아와야 했어요. 그런데 hooks를 치환하다 실행이 멈췄고, Codex는 찾지 못했으며 스킬 백업은 중복으로 로드됐어요. 열린 PR에서 이 세 지점을 수정했지만 최종 리뷰와 CI, Windows 통합 검증은 아직 남아 있어요.
